@@ -69,15 +69,15 @@ const Services = () => {
 
     return (
         <section id="services" className="relative py-32 bg-black overflow-hidden">
-            {/* Background Image - Drinks */}
+            {/* Background Image - Drinks - More Visible */}
             <div className="absolute inset-0 z-0">
                 <img
                     src="/kiraly-drinks.jpg"
                     alt="Király Rendezvényház"
-                    className="w-full h-full object-cover opacity-30"
+                    className="w-full h-full object-cover opacity-40"
                 />
-                {/* Dark overlay */}
-                <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/90 to-black"></div>
+                {/* Lighter overlay for better visibility */}
+                <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/80 to-black"></div>
             </div>
 
             {/* Gold Sparks/Particles */}

@@ -35,11 +35,11 @@ const Navbar = () => {
                         alt="Király Rendezvényház"
                         className="h-10 w-auto object-contain"
                     />
-                    <div className="hidden md:block">
-                        <div className="text-xl font-serif font-bold text-gradient-gold leading-tight">
+                    <div>
+                        <div className="text-lg md:text-xl font-serif font-bold text-gradient-gold leading-tight">
                             KIRÁLY
                         </div>
-                        <div className="text-xs text-gray-400 tracking-widest uppercase">
+                        <div className="text-[10px] md:text-xs text-gray-400 tracking-widest uppercase">
                             Rendezvényház
                         </div>
                     </div>
